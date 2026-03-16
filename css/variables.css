@@ -1,0 +1,45 @@
+:root {
+  /* Colors */
+  --bg: #020408;
+  --bg-2: #050d12;
+  --bg-3: #081520;
+  --surface: #0a1e2c;
+  --surface-2: #0f2a3d;
+
+  --accent: #00ffe7;
+  --accent-2: #ff4b00;
+  --accent-3: #ffe100;
+  --accent-4: #7b2fff;
+
+  --text-primary: #e8f4f8;
+  --text-secondary: #7aafc4;
+  --text-muted: #3a6b7f;
+
+  --danger: #ff2c2c;
+  --warning: #ff8800;
+  --critical: #ff00aa;
+  --safe: #00ff88;
+
+  /* Gradients */
+  --grad-hero: linear-gradient(135deg, #020408 0%, #031525 50%, #050b15 100%);
+  --grad-accent: linear-gradient(90deg, var(--accent), var(--accent-4));
+  --grad-danger: linear-gradient(90deg, var(--danger), var(--accent-2));
+
+  /* Fonts */
+  --font-display: 'Orbitron', monospace;
+  --font-body: 'Rajdhani', sans-serif;
+  --font-mono: 'Share Tech Mono', monospace;
+
+  /* Spacing */
+  --section-pad: 120px 40px;
+  --max-width: 1400px;
+
+  /* Borders */
+  --border: 1px solid rgba(0, 255, 231, 0.12);
+  --border-accent: 1px solid rgba(0, 255, 231, 0.4);
+
+  /* Shadows */
+  --glow-accent: 0 0 20px rgba(0, 255, 231, 0.3);
+  --glow-danger: 0 0 20px rgba(255, 44, 44, 0.4);
+  --glow-orange: 0 0 20px rgba(255, 75, 0, 0.4);
+}

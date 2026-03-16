@@ -1,0 +1,290 @@
+/* =====================================================
+   RESPONSIVE.CSS — Mobile First, All Breakpoints
+   Aditya Research Organization
+   ===================================================== */
+
+/* ---- TABLET: 1024px and below ---- */
+@media (max-width: 1024px) {
+
+  /* Nav */
+  .nav { padding: 16px 24px; }
+  .nav-links { display: none; }
+
+  /* Hero */
+  .hero-stats { gap: 12px; }
+  .stat-card { min-width: 120px; padding: 16px 20px; }
+  .stat-value { font-size: 26px; }
+
+  /* Atmosphere */
+  .atmo-visual-wrap {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .atmo-scene {
+    height: 460px;
+    transform: scale(0.8);
+    transform-origin: center center;
+    margin: -40px auto;
+  }
+  .atmo-details { max-width: 600px; margin: 0 auto; }
+
+  /* Ozone */
+  .ozone-visual { grid-template-columns: 1fr; gap: 40px; }
+  #ozoneCanvas { max-width: 100%; height: 340px; }
+
+  /* Globe */
+  .globe-wrap { grid-template-columns: 1fr; gap: 40px; }
+  #globeCanvas { width: 340px !important; height: 340px !important; }
+  .globe-canvas-wrap { justify-content: center; }
+
+  /* Data */
+  .data-grid { grid-template-columns: 1fr; gap: 32px; }
+
+  /* Solutions */
+  .solutions-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Footer */
+  .footer-content { grid-template-columns: 1fr; gap: 40px; }
+  .footer-links { flex-direction: row; }
+
+  /* Clock */
+  .clock-num { font-size: clamp(36px, 6vw, 72px); }
+}
+
+/* ---- MOBILE LARGE: 768px and below ---- */
+@media (max-width: 768px) {
+
+  :root {
+    --section-pad: 72px 20px;
+  }
+
+  /* Nav */
+  .nav { padding: 14px 20px; }
+  .nav-logo { font-size: 15px; }
+  .nav-logo-icon { font-size: 18px; }
+  .nav-status .status-text { display: none; }
+  .nav-status { gap: 6px; }
+
+  /* Hero */
+  .hero-content { padding: 20px 16px; }
+  .hero-tag { font-size: 9px; letter-spacing: 3px; margin-bottom: 20px; }
+  .hero-title { letter-spacing: 3px; margin-bottom: 20px; }
+  .hero-subtitle { font-size: 15px; margin-bottom: 32px; }
+  .hero-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 36px;
+  }
+  .stat-card { min-width: unset; padding: 14px 12px; }
+  .stat-value { font-size: 22px; }
+  .stat-unit { font-size: 10px; }
+  .stat-label { font-size: 9px; }
+  .hero-cta { padding: 14px 28px; font-size: 11px; }
+  .hero-scroll-indicator { display: none; }
+
+  /* Section headers */
+  .section-tag { font-size: 9px; letter-spacing: 3px; }
+  .section-desc { font-size: 15px; padding: 0 10px; }
+
+  /* Atmosphere */
+  .atmo-scene {
+    height: 340px;
+    transform: scale(0.58);
+    transform-origin: center center;
+    margin: -80px auto -60px;
+  }
+  .layer-info { display: none; }
+  .atmo-details { gap: 10px; }
+  .detail-card { padding: 16px; }
+  .detail-card h3 { font-size: 11px; }
+  .detail-card p { font-size: 12px; }
+
+  /* Ozone */
+  #ozoneCanvas { height: 280px; }
+  .ozone-stats-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .oz-stat { padding: 16px 12px; }
+  .oz-stat-num { font-size: 24px; }
+  .oz-stat-txt { font-size: 11px; }
+
+  /* Sunburn steps */
+  .sunburn-steps {
+    flex-direction: column;
+    align-items: center;
+    gap: 0;
+  }
+  .sb-step { max-width: 100%; width: 100%; }
+  .sb-arrow {
+    transform: rotate(90deg);
+    padding: 8px 0;
+    font-size: 18px;
+  }
+
+  /* Globe */
+  #globeCanvas { width: 280px !important; height: 280px !important; }
+  .globe-info h2 { font-size: 26px; }
+  .globe-info p { font-size: 14px; }
+  .hotspot { padding: 10px 14px; }
+  .hotspot-flag { font-size: 18px; }
+  .hotspot-name { font-size: 10px; }
+  .hotspot-detail { font-size: 11px; }
+
+  /* Impacts */
+  .impacts-grid { grid-template-columns: 1fr; gap: 16px; }
+  .impact-card { padding: 20px; }
+  .impact-icon { font-size: 28px; }
+  .impact-content h3 { font-size: 11px; }
+  .impact-content p { font-size: 13px; }
+
+  /* Climate Clock */
+  .climate-clock { gap: 2px; }
+  .clock-num { font-size: clamp(28px, 8vw, 56px); }
+  .clock-sep { font-size: clamp(28px, 8vw, 56px); padding-bottom: 22px; }
+  .clock-tag { font-size: 8px; letter-spacing: 2px; }
+  .clock-unit { min-width: 60px; }
+  .clock-label { font-size: 9px; letter-spacing: 3px; text-align: center; padding: 0 16px; }
+  .clock-desc p { font-size: 14px; }
+
+  /* Data terminal */
+  .terminal-title { font-size: 9px; }
+  .terminal-body { padding: 14px; }
+  .t-line { font-size: 11px; margin-bottom: 8px; }
+
+  /* Timeline */
+  .timeline-panel { padding: 20px; }
+  .timeline-title { font-size: 12px; }
+  .tl-year { font-size: 10px; min-width: 38px; }
+  .tl-text { font-size: 12px; }
+  .timeline::before { left: 48px; }
+
+  /* Solutions */
+  .solutions-grid { grid-template-columns: 1fr; gap: 14px; }
+  .sol-card { padding: 24px 20px; }
+  .sol-icon { font-size: 32px; margin-bottom: 14px; }
+  .sol-card h3 { font-size: 11px; }
+  .sol-card p { font-size: 13px; }
+
+  /* Callout */
+  .callout-banner { padding: 48px 24px; }
+  .callout-text { font-size: clamp(18px, 5vw, 32px); }
+  .callout-sub { font-size: 10px; letter-spacing: 1px; }
+
+  /* Footer */
+  .footer { padding: 60px 20px 0; }
+  .footer-content { gap: 32px; }
+  .footer-logo { font-size: 22px; }
+  .footer-org { font-size: 9px; letter-spacing: 4px; }
+  .footer-mission { font-size: 13px; }
+  .footer-links { flex-direction: column; gap: 24px; }
+  .footer-col h4 { font-size: 10px; }
+  .footer-col li { font-size: 12px; }
+  .footer-bottom-inner {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+    padding: 20px 0 24px;
+  }
+  .footer-copy, .footer-credit, .footer-warning { font-size: 11px; }
+
+  /* Loader */
+  .loader-title { font-size: clamp(16px, 5vw, 28px); letter-spacing: 4px; }
+  .loader-bar-wrap { width: 240px; }
+  .loader-bottom { font-size: 8px; letter-spacing: 2px; text-align: center; padding: 0 20px; }
+}
+
+/* ---- MOBILE SMALL: 480px and below ---- */
+@media (max-width: 480px) {
+
+  :root { --section-pad: 60px 16px; }
+
+  /* Nav */
+  .nav { padding: 12px 16px; }
+  .nav-logo { font-size: 13px; letter-spacing: 2px; }
+  .nav-logo-sub { font-size: 7px; letter-spacing: 2px; }
+
+  /* Hero */
+  .hero-stats { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .stat-card { padding: 12px 10px; }
+  .stat-value { font-size: 20px; }
+
+  /* Atmosphere scene: shrink further */
+  .atmo-scene {
+    transform: scale(0.44);
+    margin: -110px auto -90px;
+    height: 280px;
+  }
+
+  /* Ozone stats: stack to 1 col */
+  .ozone-stats-grid { grid-template-columns: 1fr; }
+
+  /* Globe canvas */
+  #globeCanvas { width: 240px !important; height: 240px !important; }
+
+  /* Clock: hide days on very small screens, shrink further */
+  .clock-num { font-size: clamp(22px, 9vw, 44px); }
+  .clock-sep { font-size: clamp(22px, 9vw, 44px); padding-bottom: 18px; }
+  .clock-unit { min-width: 44px; }
+
+  /* Terminal: reduce font even more */
+  .t-line { font-size: 10px; }
+
+  /* Sunburn steps */
+  .sb-step { padding: 18px 14px; }
+  .sb-icon { font-size: 28px; }
+  .sb-label { font-size: 9px; }
+  .sb-desc { font-size: 11px; }
+
+  /* Impact cards */
+  .impact-data { flex-wrap: wrap; gap: 8px; }
+
+  /* Hotspot list */
+  .hotspot-severity { display: none; }
+}
+
+/* ---- TINY: 360px and below ---- */
+@media (max-width: 360px) {
+
+  .hero-stats { grid-template-columns: 1fr 1fr; gap: 6px; }
+  .stat-value { font-size: 18px; }
+  .hero-cta { padding: 12px 20px; font-size: 10px; }
+
+  .atmo-scene {
+    transform: scale(0.38);
+    margin: -120px auto -100px;
+  }
+
+  #globeCanvas { width: 200px !important; height: 200px !important; }
+
+  .clock-num { font-size: 20px; }
+  .clock-sep { font-size: 20px; }
+}
+
+/* ---- LANDSCAPE MOBILE ---- */
+@media (max-width: 768px) and (orientation: landscape) {
+  .hero { min-height: 100vh; }
+  .hero-content { padding: 80px 20px 20px; }
+  .hero-title { margin-bottom: 12px; }
+  .hero-subtitle { font-size: 14px; margin-bottom: 20px; }
+  .hero-stats { gap: 8px; margin-bottom: 20px; }
+  .stat-card { padding: 10px 12px; }
+  .atmo-scene {
+    transform: scale(0.5);
+    margin: -90px auto -70px;
+  }
+}
+
+/* ---- TOUCH: disable hover effects on touch devices ---- */
+@media (hover: none) {
+  .cursor-ring, .cursor-dot { display: none; }
+  body { cursor: auto; }
+  .impact-card:hover { transform: none; }
+  .sol-card:hover { transform: none; }
+  .hotspot:hover { transform: none; }
+  .oz-stat:hover { transform: none; }
+  .atmo-layer:hover .layer-tooltip { display: none; }
+}
+
+/* ---- HIGH DPI / RETINA ---- */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .noise-overlay { opacity: 0.015; }
+}

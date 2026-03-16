@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ADITYA — Earth Crisis Observatory</title>
+  <meta name="description" content="A futuristic visualization of Earth's atmospheric collapse, ozone depletion, and human environmental destruction. By Aditya Research Organization.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/loader.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/atmosphere.css">
+  <link rel="stylesheet" href="css/impacts.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="noise-overlay"></div>
+  <div class="page-progress"><div class="page-progress-fill"></div></div>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-grid"></div>
+    <div class="loader-center">
+      <div class="loader-hex">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="50,3 97,27.5 97,72.5 50,97 3,72.5 3,27.5" stroke="rgba(0,255,231,0.6)" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+          <polygon points="50,15 85,33.5 85,66.5 50,85 15,66.5 15,33.5" stroke="rgba(0,255,231,0.3)" stroke-width="1" fill="none"/>
+        </svg>
+        <div class="loader-hex-inner"></div>
+        <div class="loader-hex-text">⬡<span>ARO</span></div>
+      </div>
+      <div class="loader-title"><em>ADITYA</em> RESEARCH<br>OBSERVATORY</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar-track"><div class="loader-bar-fill" id="loaderFill"></div></div>
+        <div class="loader-status" id="loaderStatus">INITIALIZING EARTH CRISIS MONITOR...</div>
+      </div>
+    </div>
+    <div class="loader-bottom">EARTH CRISIS OBSERVATORY · ALL DATA BASED ON SCIENTIFIC RESEARCH</div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="nav-logo-icon">⬡</span>
+      <div><span>ADITYA</span><span class="nav-logo-sub">RESEARCH ORGANIZATION</span></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#atmosphere">ATMOSPHERE</a></li>
+      <li><a href="#ozone">OZONE</a></li>
+      <li><a href="#globe">GLOBE</a></li>
+      <li><a href="#impacts">IMPACTS</a></li>
+      <li><a href="#clock">CLOCK</a></li>
+      <li><a href="#data">DATA</a></li>
+    </ul>
+    <div class="nav-status"><span class="status-dot"></span><span class="status-text">LIVE MONITORING</span></div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-scanline"></div>
+    <div class="hero-content">
+      <div class="hero-tag">EARTH CRISIS OBSERVATORY · EST. 2024</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">OUR PLANET</span>
+        <span class="hero-title-line accent">IS BURNING</span>
+      </h1>
+      <p class="hero-subtitle">The atmosphere is collapsing. Ozone is depleting. Humanity caused this.<br>This is real. This is now. This is irreversible — unless we act.</p>
+      <div class="hero-stats">
+        <div class="stat-card"><div class="stat-value" data-target="415">0</div><div class="stat-unit">ppm CO₂</div><div class="stat-label">Atmospheric Carbon</div></div>
+        <div class="stat-card"><div class="stat-value" data-target="1.2">0</div><div class="stat-unit">°C</div><div class="stat-label">Global Temp Rise</div></div>
+        <div class="stat-card"><div class="stat-value" data-target="23">0</div><div class="stat-unit">Million km²</div><div class="stat-label">Ozone Hole Size</div></div>
+        <div class="stat-card"><div class="stat-value" data-target="8">0</div><div class="stat-unit">Million Tons</div><div class="stat-label">Ocean Plastic/Year</div></div>
+      </div>
+      <a href="#atmosphere" class="hero-cta"><span>EXPLORE THE CRISIS</span><span class="cta-arrow">↓</span></a>
+    </div>
+    <div class="hero-scroll-indicator"><div class="scroll-bar"></div><span>SCROLL</span></div>
+  </section>
+
+  <!-- ATMOSPHERE -->
+  <section class="atmosphere-section" id="atmosphere">
+    <div class="section-header">
+      <div class="section-tag">MODULE 01 // ATMOSPHERIC LAYERS</div>
+      <h2 class="section-title">THE ATMOSPHERE</h2>
+      <p class="section-desc">Earth's protective shell — now compromised by human activity across every layer.</p>
+    </div>
+    <div class="atmo-visual-wrap">
+      <div class="atmo-scene" id="atmoScene">
+        <div class="earth-core">
+          <div class="earth-glow"></div>
+          <div class="earth-surface"><span class="earth-label">EARTH</span></div>
+        </div>
+        <div class="atmo-layer layer-tropo" data-layer="troposphere">
+          <div class="layer-ring"></div>
+          <div class="layer-info"><span class="layer-name">TROPOSPHERE</span><span class="layer-range">0 – 12 km</span></div>
+          <div class="layer-tooltip"><strong>Troposphere</strong>Where weather happens. CO₂, methane, and aerosol pollution trap heat here — causing the greenhouse effect and extreme weather events.</div>
+        </div>
+        <div class="atmo-layer layer-strato" data-layer="stratosphere">
+          <div class="layer-ring"></div>
+          <div class="layer-info"><span class="layer-name">STRATOSPHERE</span><span class="layer-range">12 – 50 km</span></div>
+          <div class="layer-tooltip"><strong>Stratosphere</strong>Home of the ozone layer. CFCs and halons from human industry are destroying ozone here, letting deadly UV-B radiation reach the surface.</div>
+        </div>
+        <div class="atmo-layer layer-meso" data-layer="mesosphere">
+          <div class="layer-ring"></div>
+          <div class="layer-info"><span class="layer-name">MESOSPHERE</span><span class="layer-range">50 – 85 km</span></div>
+          <div class="layer-tooltip"><strong>Mesosphere</strong>Burns meteors. Space debris from human launches is increasing, with micro-particles altering chemistry at this level.</div>
+        </div>
+        <div class="atmo-layer layer-thermo" data-layer="thermosphere">
+          <div class="layer-ring"></div>
+          <div class="layer-info"><span class="layer-name">THERMOSPHERE</span><span class="layer-range">85 – 600 km</span></div>
+          <div class="layer-tooltip"><strong>Thermosphere</strong>Absorbs X-rays and UV. Rising greenhouse gases are actually cooling this layer, compressing it and affecting satellite orbits.</div>
+        </div>
+        <div class="uv-beam uv-1"></div>
+        <div class="uv-beam uv-2"></div>
+        <div class="uv-beam uv-3"></div>
+        <div class="ozone-hole-marker"><div class="ozone-crack"></div><span class="ozone-label">⚠ OZONE BREACH</span></div>
+        <div class="particle-cloud" id="particleCloud"></div>
+      </div>
+      <div class="atmo-details" id="atmoDetails">
+        <div class="detail-card active" data-layer="troposphere">
+          <div class="detail-icon">🌫</div><h3>Troposphere Crisis</h3>
+          <p>Human-released CO₂ has increased from 280 ppm (pre-industrial) to over 415 ppm today — a 48% increase. This traps infrared radiation causing surface warming of 1.2°C already.</p>
+          <div class="detail-bar"><div class="detail-bar-fill" style="width:82%"></div><span>Pollution Index: 82%</span></div>
+        </div>
+        <div class="detail-card" data-layer="stratosphere">
+          <div class="detail-icon">☀️</div><h3>Stratosphere Breach</h3>
+          <p>CFCs from refrigerants, aerosols, and industrial solvents break down ozone molecules. Every CFC molecule can destroy 100,000 ozone molecules over its lifetime.</p>
+          <div class="detail-bar"><div class="detail-bar-fill" style="width:67%"></div><span>Ozone Depletion: 67%</span></div>
+        </div>
+        <div class="detail-card" data-layer="mesosphere">
+          <div class="detail-icon">🚀</div><h3>Mesosphere Contamination</h3>
+          <p>Over 9,000 tons of space debris orbits Earth. Rocket exhaust deposits alumina particles in the mesosphere, altering its chemical balance and temperature gradients.</p>
+          <div class="detail-bar"><div class="detail-bar-fill" style="width:34%"></div><span>Contamination: 34%</span></div>
+        </div>
+        <div class="detail-card" data-layer="thermosphere">
+          <div class="detail-icon">📡</div><h3>Thermosphere Compression</h3>
+          <p>Rising CO₂ cools and contracts the thermosphere. This increases satellite drag, shortens orbital lifespans, and disrupts GPS accuracy and communication systems globally.</p>
+          <div class="detail-bar"><div class="detail-bar-fill" style="width:45%"></div><span>Disruption Level: 45%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OZONE -->
+  <section class="ozone-section" id="ozone">
+    <div class="section-header">
+      <div class="section-tag">MODULE 02 // SOLAR RADIATION</div>
+      <h2 class="section-title">THE OZONE CATASTROPHE</h2>
+      <p class="section-desc">Our UV shield is dissolving. The consequences reach every living cell on Earth.</p>
+    </div>
+    <div class="ozone-visual">
+      <canvas id="ozoneCanvas"></canvas>
+      <div class="ozone-stats-grid">
+        <div class="oz-stat"><div class="oz-stat-num">60%</div><div class="oz-stat-txt">Ozone depletion over Antarctica at peak</div></div>
+        <div class="oz-stat"><div class="oz-stat-num">+300%</div><div class="oz-stat-txt">Increase in UV-B radiation reaching surface</div></div>
+        <div class="oz-stat"><div class="oz-stat-num">2M+</div><div class="oz-stat-txt">Skin cancer cases annually linked to UV exposure</div></div>
+        <div class="oz-stat"><div class="oz-stat-num">2065</div><div class="oz-stat-txt">Projected full ozone recovery year — if CFC ban holds</div></div>
+      </div>
+    </div>
+    <div class="sunburn-diagram">
+      <h3 class="diagram-title">HOW UV RADIATION BURNS LIFE</h3>
+      <div class="sunburn-steps">
+        <div class="sb-step"><div class="sb-icon sun-icon">☀</div><div class="sb-label">SUN EMITS UV</div><div class="sb-desc">Constant UV-A, UV-B & UV-C radiation streams toward Earth at 300,000 km/s</div></div>
+        <div class="sb-arrow">→</div>
+        <div class="sb-step"><div class="sb-icon ozone-icon">○</div><div class="sb-label">OZONE HOLE</div><div class="sb-desc">CFC molecules catalytically destroy O₃, creating a thinning breach over the poles</div></div>
+        <div class="sb-arrow">→</div>
+        <div class="sb-step"><div class="sb-icon beam-icon">⚡</div><div class="sb-label">UV PENETRATES</div><div class="sb-desc">UV-B passes through — 300% more intense than pre-industrial levels</div></div>
+        <div class="sb-arrow">→</div>
+        <div class="sb-step"><div class="sb-icon dna-icon">🧬</div><div class="sb-label">DNA DAMAGE</div><div class="sb-desc">Radiation breaks DNA strands in living cells, causing mutations and cancer</div></div>
+        <div class="sb-arrow">→</div>
+        <div class="sb-step"><div class="sb-icon death-icon">💀</div><div class="sb-label">ECOSYSTEM COLLAPSE</div><div class="sb-desc">Phytoplankton die, food chains collapse, crops fail, desertification spreads</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOBE -->
+  <section class="globe-section" id="globe">
+    <div class="section-header">
+      <div class="section-tag">MODULE 03 // CRISIS MAPPING</div>
+      <h2 class="section-title">CRISIS HOTSPOTS</h2>
+      <p class="section-desc">Live damage mapping — every red dot is a human-caused catastrophe in progress.</p>
+    </div>
+    <div class="globe-wrap">
+      <div class="globe-canvas-wrap">
+        <canvas id="globeCanvas"></canvas>
+        <div class="globe-hud">
+          <div class="hud-dot" style="top:22%;left:18%"></div>
+          <div class="hud-dot" style="top:65%;left:72%;animation-delay:0.8s"></div>
+          <div class="hud-dot" style="top:40%;left:55%;animation-delay:1.4s"></div>
+        </div>
+      </div>
+      <div class="globe-info">
+        <h2>EARTH IS UNDER<br><span>SIMULTANEOUS ATTACK</span></h2>
+        <p>Every continent is experiencing human-caused environmental breakdown. These are not isolated events — they are interconnected systems failing in cascade.</p>
+        <div class="hotspot-list">
+          <div class="hotspot"><span class="hotspot-flag">🇦🇶</span><div class="hotspot-info"><span class="hotspot-name">ANTARCTICA</span><span class="hotspot-detail">Ozone hole — 23 million km² at peak</span></div><span class="hotspot-severity sev-critical">CRITICAL</span></div>
+          <div class="hotspot"><span class="hotspot-flag">🇧🇷</span><div class="hotspot-info"><span class="hotspot-name">AMAZON BASIN</span><span class="hotspot-detail">11,000 km² of rainforest burned in 2023</span></div><span class="hotspot-severity sev-critical">CRITICAL</span></div>
+          <div class="hotspot"><span class="hotspot-flag">🇦🇺</span><div class="hotspot-info"><span class="hotspot-name">GREAT BARRIER REEF</span><span class="hotspot-detail">5th mass bleaching event in 8 years</span></div><span class="hotspot-severity sev-critical">CRITICAL</span></div>
+          <div class="hotspot"><span class="hotspot-flag">🇬🇱</span><div class="hotspot-info"><span class="hotspot-name">GREENLAND</span><span class="hotspot-detail">280 billion tons of ice lost per year</span></div><span class="hotspot-severity sev-critical">CRITICAL</span></div>
+          <div class="hotspot"><span class="hotspot-flag">🇷🇺</span><div class="hotspot-info"><span class="hotspot-name">SIBERIAN PERMAFROST</span><span class="hotspot-detail">Thawing releasing ancient methane stores</span></div><span class="hotspot-severity sev-high">HIGH</span></div>
+          <div class="hotspot"><span class="hotspot-flag">🌏</span><div class="hotspot-info"><span class="hotspot-name">PACIFIC OCEAN</span><span class="hotspot-detail">Garbage patch 3× the size of France</span></div><span class="hotspot-severity sev-severe">SEVERE</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACTS -->
+  <section class="impacts-section" id="impacts">
+    <div class="section-header">
+      <div class="section-tag">MODULE 04 // HUMAN ENVIRONMENTAL IMPACT</div>
+      <h2 class="section-title">WHAT HUMANS HAVE DONE</h2>
+      <p class="section-desc">A catalog of destruction — systematic, accelerating, and largely preventable.</p>
+    </div>
+    <div class="impacts-grid">
+      <div class="impact-card card-danger"><div class="impact-card-bg"></div><div class="impact-icon">🌲</div><div class="impact-content"><h3>DEFORESTATION</h3><div class="impact-meter"><div class="impact-fill" style="--w:89%"></div></div><p>15 billion trees are cut down every year. Since civilization began, humans have removed 46% of all trees on Earth. The Amazon — the planet's lung — is burning at record rates.</p><div class="impact-data"><span>15B trees/year</span><span>46% lost globally</span></div></div></div>
+      <div class="impact-card card-warning"><div class="impact-card-bg"></div><div class="impact-icon">🏭</div><div class="impact-content"><h3>AIR POLLUTION</h3><div class="impact-meter"><div class="impact-fill" style="--w:94%"></div></div><p>7 million people die each year from air pollution — more than AIDS, tuberculosis and malaria combined. 99% of the global population breathes air that exceeds WHO safety limits.</p><div class="impact-data"><span>7M deaths/year</span><span>99% affected</span></div></div></div>
+      <div class="impact-card card-danger"><div class="impact-card-bg"></div><div class="impact-icon">🌊</div><div class="impact-content"><h3>OCEAN ACIDIFICATION</h3><div class="impact-meter"><div class="impact-fill" style="--w:71%"></div></div><p>Oceans absorb 30% of CO₂ emissions, becoming 30% more acidic since industrialization. Coral reefs — hosting 25% of all marine species — are dying. By 2050, reefs may vanish entirely.</p><div class="impact-data"><span>30% more acidic</span><span>50% coral gone</span></div></div></div>
+      <div class="impact-card card-critical"><div class="impact-card-bg"></div><div class="impact-icon">🧊</div><div class="impact-content"><h3>ICE CAP MELTING</h3><div class="impact-meter"><div class="impact-fill" style="--w:78%"></div></div><p>Arctic sea ice is declining at 13% per decade. Greenland and Antarctica are losing 427 billion tons of ice per year. Sea levels are rising 3.6mm annually, threatening coastal cities globally.</p><div class="impact-data"><span>427B tons/year</span><span>3.6mm rise/year</span></div></div></div>
+      <div class="impact-card card-warning"><div class="impact-card-bg"></div><div class="impact-icon">🗑</div><div class="impact-content"><h3>PLASTIC POLLUTION</h3><div class="impact-meter"><div class="impact-fill" style="--w:85%"></div></div><p>8 million metric tons of plastic enter the ocean every year. Microplastics have been found in human blood, lungs, and placentas. The Great Pacific Garbage Patch is 3× the size of France.</p><div class="impact-data"><span>8M tons/year</span><span>Found in blood</span></div></div></div>
+      <div class="impact-card card-critical"><div class="impact-card-bg"></div><div class="impact-icon">🦏</div><div class="impact-content"><h3>MASS EXTINCTION</h3><div class="impact-meter"><div class="impact-fill" style="--w:96%"></div></div><p>We are in Earth's 6th mass extinction — the first caused by a single species. 1 million species face extinction. Species are dying 1,000× faster than the natural background rate.</p><div class="impact-data"><span>1M species at risk</span><span>1000× faster rate</span></div></div></div>
+      <div class="impact-card card-danger"><div class="impact-card-bg"></div><div class="impact-icon">💧</div><div class="impact-content"><h3>GROUNDWATER DEPLETION</h3><div class="impact-meter"><div class="impact-fill" style="--w:62%"></div></div><p>Aquifers formed over millions of years are being drained in decades. 2 billion people lack access to safe drinking water. By 2025, 50% of the world's population could face water scarcity.</p><div class="impact-data"><span>2B lack safe water</span><span>Irreversible loss</span></div></div></div>
+      <div class="impact-card card-warning"><div class="impact-card-bg"></div><div class="impact-icon">🌾</div><div class="impact-content"><h3>SOIL DEGRADATION</h3><div class="impact-meter"><div class="impact-fill" style="--w:74%"></div></div><p>33% of Earth's soils are already degraded. Industrial agriculture erodes 24 billion tons of fertile soil annually. At current rates, we have fewer than 60 harvests left before topsoil is gone.</p><div class="impact-data"><span>24B tons eroded</span><span>&lt;60 harvests left</span></div></div></div>
+    </div>
+  </section>
+
+  <!-- CLIMATE CLOCK -->
+  <section class="clock-section" id="clock">
+    <div class="clock-wrap">
+      <div class="clock-label">⚠ TIME REMAINING BEFORE 1.5°C IRREVERSIBLE THRESHOLD</div>
+      <div class="climate-clock">
+        <div class="clock-unit"><span class="clock-num" id="clockYears">00</span><span class="clock-tag">YEARS</span></div>
+        <span class="clock-sep">:</span>
+        <div class="clock-unit"><span class="clock-num" id="clockDays">000</span><span class="clock-tag">DAYS</span></div>
+        <span class="clock-sep">:</span>
+        <div class="clock-unit"><span class="clock-num" id="clockHours">00</span><span class="clock-tag">HOURS</span></div>
+        <span class="clock-sep">:</span>
+        <div class="clock-unit"><span class="clock-num" id="clockMins">00</span><span class="clock-tag">MINUTES</span></div>
+        <span class="clock-sep">:</span>
+        <div class="clock-unit"><span class="clock-num" id="clockSecs">00</span><span class="clock-tag">SECONDS</span></div>
+      </div>
+      <div class="clock-desc">
+        <p>Based on IPCC projections, humanity has until approximately <strong>2030</strong> to halve global emissions to avoid breaching the 1.5°C warming threshold. Beyond this point, many climate tipping points become <strong>irreversible</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DATA -->
+  <section class="data-section" id="data">
+    <div class="section-header">
+      <div class="section-tag">MODULE 05 // CRITICAL DATA</div>
+      <h2 class="section-title">THE NUMBERS DON'T LIE</h2>
+    </div>
+    <div class="data-grid">
+      <div class="data-terminal">
+        <div class="terminal-header">
+          <span class="t-dot red"></span><span class="t-dot yellow"></span><span class="t-dot green"></span>
+          <span class="terminal-title">EMISSION_TRACKER.exe — ADITYA RESEARCH v4.2</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <div class="t-line">> Initializing Earth Crisis Monitor v4.2...</div>
+          <div class="t-line">> CO₂ levels: <span class="t-red">415 ppm [CRITICAL — SAFE LIMIT: 350]</span></div>
+          <div class="t-line">> Methane: <span class="t-orange">1908 ppb [DANGER — 2.6× pre-industrial]</span></div>
+          <div class="t-line">> Nitrous Oxide: <span class="t-orange">334 ppb [WARNING — rising]</span></div>
+          <div class="t-line">> Global Temp Anomaly: <span class="t-red">+1.2°C above 1850 baseline</span></div>
+          <div class="t-line">> Sea Level Rise (since 1900): <span class="t-red">+20cm [accelerating]</span></div>
+          <div class="t-line">> Arctic Ice Volume Loss: <span class="t-red">-75% since 1980</span></div>
+          <div class="t-line">> Ozone Hole Max Area: <span class="t-red">~23M km² [SEVERE]</span></div>
+          <div class="t-line">> Deforestation Rate: <span class="t-orange">15B trees/year</span></div>
+          <div class="t-line">> Species Extinction Rate: <span class="t-red">1000× natural background</span></div>
+          <div class="t-line">> Ocean pH Change: <span class="t-orange">-0.1 units (30% more acidic)</span></div>
+          <div class="t-line">> Plastic in Ocean: <span class="t-orange">150M+ metric tons [cumulative]</span></div>
+          <div class="t-line t-blink">> STATUS: <span class="t-red">⚠ PLANETARY EMERGENCY — ACT NOW ▮</span></div>
+        </div>
+      </div>
+      <div class="timeline-panel">
+        <h3 class="timeline-title">INDUSTRIAL DESTRUCTION TIMELINE</h3>
+        <div class="timeline">
+          <div class="tl-item"><div class="tl-year">1750</div><div class="tl-dot"></div><div class="tl-text">Industrial Revolution begins. Coal combustion releases CO₂ at unprecedented scale.</div></div>
+          <div class="tl-item"><div class="tl-year">1930</div><div class="tl-dot"></div><div class="tl-text">CFCs invented. Hailed as "miracle chemicals." Begin accumulating in stratosphere silently.</div></div>
+          <div class="tl-item"><div class="tl-year">1974</div><div class="tl-dot"></div><div class="tl-text">Scientists first warn CFCs are destroying ozone. Industry lobbied hard to deny for 13 more years.</div></div>
+          <div class="tl-item"><div class="tl-year">1985</div><div class="tl-dot"></div><div class="tl-text">Antarctic ozone hole discovered. World finally acknowledges the catastrophe already underway.</div></div>
+          <div class="tl-item"><div class="tl-year">1987</div><div class="tl-dot"></div><div class="tl-text">Montreal Protocol signed. CFCs banned. A rare success — but decades of damage already locked in.</div></div>
+          <div class="tl-item"><div class="tl-year">1997</div><div class="tl-dot"></div><div class="tl-text">Kyoto Protocol adopted. Wealthy nations pledge emission cuts. Most fail to meet targets.</div></div>
+          <div class="tl-item"><div class="tl-year">2015</div><div class="tl-dot"></div><div class="tl-text">Paris Agreement. 196 nations pledge to stay below 1.5°C. Current policies track for 2.7°C.</div></div>
+          <div class="tl-item"><div class="tl-year">2023</div><div class="tl-dot active"></div><div class="tl-text">Hottest year ever recorded. 1.5°C threshold crossed briefly for the first time in human history.</div></div>
+          <div class="tl-item future"><div class="tl-year">2030?</div><div class="tl-dot future-dot"></div><div class="tl-text">IPCC deadline to halve global emissions. After this: irreversible tipping cascades.</div></div>
+          <div class="tl-item future"><div class="tl-year">2050?</div><div class="tl-dot future-dot"></div><div class="tl-text">Projected: 2°C+ warming. Mass displacement. Ecosystem collapse. Civilizational stress.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="solutions-section" id="solutions">
+    <div class="section-header">
+      <div class="section-tag">MODULE 06 // PATHWAYS FORWARD</div>
+      <h2 class="section-title" style="background:linear-gradient(135deg,var(--text-primary),var(--safe));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">THERE IS STILL HOPE</h2>
+      <p class="section-desc">The science is clear on solutions. What's missing is political will and collective action.</p>
+    </div>
+    <div class="solutions-grid">
+      <div class="sol-card"><span class="sol-icon">⚡</span><h3>RENEWABLE ENERGY</h3><p>Solar and wind are now the cheapest energy sources ever recorded. Full decarbonization of the global grid is technically and economically achievable by 2050.</p></div>
+      <div class="sol-card"><span class="sol-icon">🌳</span><h3>REFORESTATION</h3><p>Restoring 900 million hectares of forest could capture 25% of current CO₂ levels. Indigenous-led conservation programs have the best track records.</p></div>
+      <div class="sol-card"><span class="sol-icon">🥗</span><h3>REGENERATIVE AGRICULTURE</h3><p>Food production accounts for 26% of emissions. Shifting to plant-rich diets and regenerative farming could reduce agriculture emissions by 70%.</p></div>
+      <div class="sol-card"><span class="sol-icon">🏙</span><h3>SUSTAINABLE CITIES</h3><p>Dense, walkable cities with public transit emit 60-80% less per capita than sprawling suburban environments. Urban redesign is climate action.</p></div>
+      <div class="sol-card"><span class="sol-icon">🔬</span><h3>CFC PHASE-OUT</h3><p>The Montreal Protocol proves global coordination works. Continued enforcement and innovation in ozone-safe refrigerants is allowing the ozone layer to slowly heal.</p></div>
+      <div class="sol-card"><span class="sol-icon">🌍</span><h3>GLOBAL COOPERATION</h3><p>Climate change cannot be solved by one nation. Binding international agreements with enforcement mechanisms and climate finance for developing nations are essential.</p></div>
+    </div>
+  </section>
+
+  <!-- CALLOUT -->
+  <div class="callout-banner">
+    <div class="callout-text">THE EARTH DOESN'T NEED US.<br><span>WE NEED THE EARTH.</span></div>
+    <div class="callout-sub">EVERY DEGREE OF WARMING IS A CHOICE · EVERY SPECIES LOST IS PERMANENT</div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-grid-bg"></div>
+    <div class="footer-glow"></div>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">⬡ ADITYA</div>
+        <div class="footer-org">RESEARCH ORGANIZATION</div>
+        <p class="footer-mission">Dedicated to documenting, visualizing, and communicating the environmental crises threatening Earth's biological systems. Science-first. Truth-driven. Urgent. We believe that data, design, and storytelling can drive the action our planet desperately needs.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>RESEARCH</h4>
+          <ul><li>Ozone Studies</li><li>Climate Modeling</li><li>Biodiversity Index</li><li>Ocean Chemistry</li></ul>
+        </div>
+        <div class="footer-col">
+          <h4>RESOURCES</h4>
+          <ul><li>Data Archives</li><li>Publications</li><li>Visualizations</li><li>Open Datasets</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-divider"></div>
+      <div class="footer-bottom-inner">
+        <span class="footer-copy">© 2026 — All Rights Reserved</span>
+        <span class="footer-credit">Designed and maintained by <strong>Aditya Research Organization</strong></span>
+        <span class="footer-warning">🌍 Earth needs your action — not just your awareness.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/loader.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/atmosphere.js"></script>
+  <script src="js/ozone.js"></script>
+  <script src="js/globe.js"></script>
+  <script src="js/clock.js"></script>
+  <script src="js/impacts.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/scroll.js"></script>
+</body>
+</html>

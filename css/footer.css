@@ -1,0 +1,103 @@
+.footer {
+  position: relative;
+  background: var(--bg);
+  border-top: var(--border);
+  overflow: hidden;
+  padding: 80px 40px 0;
+}
+
+.footer-grid-bg {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(0,255,231,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,231,0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+}
+
+.footer-glow {
+  position: absolute;
+  width: 600px; height: 300px;
+  background: radial-gradient(ellipse, rgba(0,255,231,0.05) 0%, transparent 70%);
+  top: 0; left: 50%; transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.footer-content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 80px;
+  position: relative; z-index: 1;
+  padding-bottom: 60px;
+}
+
+.footer-logo {
+  font-family: var(--font-display);
+  font-size: 28px; font-weight: 900;
+  color: var(--accent);
+  letter-spacing: 4px;
+  margin-bottom: 4px;
+  text-shadow: var(--glow-accent);
+}
+.footer-org {
+  font-family: var(--font-mono);
+  font-size: 11px; letter-spacing: 6px;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+}
+.footer-mission {
+  font-size: 14px;
+  color: var(--text-secondary);
+  max-width: 440px;
+  line-height: 1.8;
+}
+
+.footer-links {
+  display: flex; gap: 60px;
+}
+.footer-col h4 {
+  font-family: var(--font-display);
+  font-size: 11px; letter-spacing: 3px;
+  color: var(--accent); margin-bottom: 20px;
+}
+.footer-col ul { display: flex; flex-direction: column; gap: 10px; }
+.footer-col li {
+  font-size: 13px; color: var(--text-muted);
+  cursor: pointer; transition: color 0.2s;
+}
+.footer-col li:hover { color: var(--text-secondary); }
+
+.footer-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+  opacity: 0.2;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.footer-bottom {
+  position: relative; z-index: 1;
+}
+.footer-bottom-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 0 32px;
+  flex-wrap: wrap; gap: 16px;
+}
+.footer-copy {
+  font-family: var(--font-mono);
+  font-size: 11px; color: var(--text-muted);
+}
+.footer-credit {
+  font-family: var(--font-mono);
+  font-size: 12px; color: var(--text-secondary);
+  text-align: center;
+}
+.footer-credit strong { color: var(--accent); }
+.footer-warning {
+  font-size: 12px; color: var(--text-muted);
+  font-style: italic;
+}
